@@ -1,0 +1,43 @@
+h1 {
+  font-weight: bold;
+}
+main {
+  display: flex;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+main section {
+  margin: auto;
+  width: 60%;
+  height: 80%;
+}
+
+.container_ingredientes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.container_ingredientes div {
+  width: 100%;
+}
+
+#listado_ingredientes {
+  overflow-y: scroll;
+}
+
+option, select {
+  width: 100%;
+  word-break: break-all;
+}
+
+.monospace_font {
+  font-family: monospace;
+}
+
+@media screen and (max-width: 500px) {
+  main section {
+    margin: auto;
+    width: 90%;
+    height: 80%;
+  }
+}

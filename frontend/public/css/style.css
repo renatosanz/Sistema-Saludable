@@ -1,0 +1,405 @@
+/* Este css es para el index*/
+/* Sería bueno separar el css del carousel y en caso de que algo no se use eliminarlo*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+
+#background-div{
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(ellipse 60% 100%, #ffffff,#39a863);
+}
+
+/* Carousel*/
+.carousel-item img {
+    margin-top: 3rem;
+    width: 100%;
+    height: 400px;
+    object-fit: fill;
+}
+
+.carousel-item .font-color{
+    padding-top: 0px;
+    color: white; 
+}
+
+
+.carousel-item h1{
+    padding-bottom: 0px;
+    letter-spacing: 1px;
+    font-weight: 400;
+    font-family: 'Amiko';
+    font-size: 70px;
+    padding-top: 20px;
+}
+
+.carousel-item p{
+    padding-bottom: 0;
+    margin-top: 0;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.carousel-item p.alime-ejer-desc{
+    padding-bottom: 0px;
+    margin-top: 0;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: white;
+}
+
+.d-img2{
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.35);
+}
+
+.padding-carrusel{
+    padding-top: 20px;
+}
+
+/* Body */
+.spacer {
+    height: 100px; 
+    margin-top: -25px;
+}
+
+/* Contenedor principal*/
+.content{
+    padding-top: 0px;
+    margin-top: 0rem;
+} 
+
+/* Contenedores */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 2px 15px 2px;
+    background-color: #ffffff;
+    margin: 5rem 5rem 0rem 5rem;
+    height: 300px;
+    border-radius: 8px;
+}
+
+.container-intro {
+    display: flex;
+    padding: 80px 200px 80px 200px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.container-intro img{
+    display: block;
+    width:  750px; 
+    height: 380px;
+    object-fit: cover;
+}
+
+.container img{
+    display: block;
+    width:  1500px; 
+    height: 980px; 
+    object-fit: cover;
+}
+
+.container-intro p{
+    text-align: justify;
+    font-size: 19px;
+    margin-bottom: 0 !important;
+    padding: 0 !important;
+}
+
+.container-text {
+    display: block;
+    margin-right: 100px;
+    font-family: 'Amiko';
+}
+
+.container-text-plato {
+    display: block;
+    margin-right: 100px;
+    font-family: 'Amiko';
+    background-color: #e6b76d;
+    border-radius: 8px;
+    padding-top: 48px;
+    margin-left: 150px;
+}
+
+#platoBuenComer{
+    padding: 50px 30px 50px 80px;
+    background-color: white;
+}
+
+#platoBuenComer-text{
+    padding: 40px 15px 40px 15px;
+    margin-left: 80px;
+    background-color: #e6b76d;
+    border-radius: 8px;
+}
+
+#platoBuenComer-text h2{
+    margin-left: 55px;
+}
+
+#platoBuenComer-text p{
+    margin-top: 20px;
+}
+
+#platoBuenComer img{
+    margin-left: 35px;
+}
+
+#cont-def{
+    background-color: #e6b76d;
+    padding: 28px 2px 15px 2px;
+    height: 250px;
+    border-radius: 8px;
+}
+
+#cont-plato{
+    /*background-color:   #da5060;*/
+    font-size: medium;
+    border-radius: 8px;
+    justify-content: space-around;
+    padding: 0 80px 0 100px;
+}
+
+#cont-porciones{
+    background-color: #5ba0ce;
+    border-radius: 8px;
+}
+
+#cont-guia{
+    background-color:  #f5a697;
+    height: 400px;
+    border-radius: 8px;
+}
+
+#cont-resultados-porciones{
+    background-color:    #e6b76d;
+    border-radius: 8px;
+}
+
+#cont-formulario{
+    background-color: #f5a697;
+    border-radius: 10px;
+}
+
+/* Titulos */
+.title{
+    display: inline;
+    font-family: 'Amiko';
+    background-color:  #f29502; /*#be0a27;  TODO: naraja-claro = FFB749   */
+    margin-left: 7%;
+    padding-right: 20px;
+    padding-left: 10px;
+    width: 65%;
+    color: whitesmoke; /* TODO: cafe oscuro: 774800    */
+}
+
+#title-def{
+    display: inline;
+    background-color:  #f29502;
+    justify-content: center;
+    align-items: center;
+    padding-left: 20px;
+    width: 100%;
+    margin-left: 2.4%;
+    margin-right: 2.4%;
+    margin-top: 2rem;
+}
+
+#title-plato{
+    /*background-color: #be0a27;*/
+    background-color:  #f29502;
+}
+
+#title-porciones{
+    background-color: #0f72b5;
+}
+
+#title-guia{
+    background-color:  #f9775d;
+}
+
+#title-res-por{
+    background-color:  #f29502;
+}
+
+#title-formulario{
+    background-color: #fa856e;
+    display: flex;
+}
+
+
+/* Parrafos */
+p{
+    margin: 2%;
+    padding: 3rex;
+    font-family: 'Amiko';
+    color: black;
+}
+
+#cont-def p{
+    margin: 2%;
+    padding: .3%;
+    font-family: 'Amiko';
+    color: black;
+}
+
+.text {
+    width: 50%;
+    padding-right: 30px;
+    padding-left: 0px;
+    color: rgb(0, 0, 0);
+    text-align: justify;
+    padding-bottom: 0ch;
+}
+
+.porciones_elementos .container {
+    padding: 0px 0px 0px 13%;
+    justify-content: center;
+}
+
+.italic-text{
+    font-style: italic;
+}
+
+/* Images */
+.image-r{
+    width: 20%;
+    margin-right: 5rem; 
+}
+
+.image-r img {
+    max-width: 100%;
+    height: auto;
+}
+
+.image-l{                   /* Plato del buen comer*/
+    width: 20%;
+    margin-left: 7rem;
+}
+
+.image-l img {               /* Plato del buen comer*/
+    max-width: 100%;
+    height: auto;
+}
+
+
+/*  Plato del buen comer botones    */
+.porciones_elementos .container {
+    padding: 0px 0px 0px 0px;
+    justify-content: center;
+    background-color: #da5060   ;
+    height: 150px;
+    margin-bottom: 0;
+    margin-top: 50px;
+}
+
+.botones-porciones{
+    display: inline-block;
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+
+.botones-porciones button{
+    background-color: #eee;
+    padding: 10px 0px;
+    letter-spacing: .5px;
+    font-family: 'Amiko';
+    border: none;
+    border-radius: 4px;
+    text-align: center;
+    width: 250px;
+    cursor: pointer;
+    border-color: #8eb640;
+    color: #999;
+    font-weight: 550;
+}
+
+.botones-porciones .ver-fru button{
+    background-color: #71e732;
+    padding: 23px 0px;
+    color: white;
+}
+
+.botones-porciones .ver-fru:hover button{
+    background-color: #71e732;
+    padding: 23px 0px;
+    color: white;
+}
+
+.botones-porciones .cer button{
+    background-color: #f5a900;
+    padding: 23px 0px;
+    color: white;
+}
+
+.botones-porciones .leg-aoa button{
+    background-color: #d7501e;
+    padding: 10px 0px;
+    color: white;
+}
+
+.botones-porciones p{
+    display: block;
+    font-size: 15px;
+    padding: 8px 0px;
+    margin: 0px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.botones-porciones .ver-fru p{
+    color: #3a8312
+}
+
+.botones-porciones .cer p{
+    color: #f5a900
+}
+
+.botones-porciones .leg-aoa p{
+    color: #d7501e
+}
+
+.botones-porciones .contenido-boton-desayuno{
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    width: 250px;
+}
+
+.botones-porciones:hover .contenido-boton-desayuno{
+    display: block;
+}
+
+.botones-porciones .cer:hover button{
+    padding: 23px 0px;
+}
+
+
+
+/* todo: Referencia*/  
+.refs{
+    margin-top: 8.5rem;
+    background-color: rgba(127, 255, 212, 0.65);
+    align-items: center;
+    padding-bottom: 1cqmin;
+}
+
+.refs h3{
+    padding-top: 1rem;
+    color: #073418;
+    text-align: center;
+}
+
+.refs p{
+    padding: 0;
+    text-align: center;
+}

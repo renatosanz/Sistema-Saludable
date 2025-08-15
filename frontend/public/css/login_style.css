@@ -1,0 +1,64 @@
+/* Estilo para encabezados y párrafos */
+body h4, body p {
+    font-family: 'Amiko';
+    font-size: larger;
+    letter-spacing: 0.05ch;
+}
+
+/* Espaciado para el formulario de registro */
+.margin-registro{
+    margin-top: 5ch;
+}
+
+/* Estilos del título en la página de login */
+.tituloLogin{
+    color: #09e352;
+    font-weight: 600;
+}
+
+h2.tituloLogin{
+    color: white;
+    font-family: 'Amiko';
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+p.tituloLogin{
+    text-align: justify;
+    font-family: 'Amiko';
+    font-weight: 500;
+}
+
+/* Estilos para el fondo con gradiente */
+.gradient-custom-2 {
+    background: #09e352;
+    background: -webkit-linear-gradient(to right, #09e352, #3edd73, #bfd736);
+    background: linear-gradient(to right, #09e352, #3edd73, #bfd736);
+    color: white; /* Color de texto blanco */
+}
+
+
+.gradient-custom-2 * {
+    color: white;
+}
+
+/* Media queries para ajustes de diseño en pantallas grandes */
+@media (min-width: 768px) {
+    .gradient-form {
+        height: 100vh !important;
+    }
+}
+
+@media (min-width: 769px) {
+    .gradient-custom-2 {
+        border-top-right-radius: .3rem;
+        border-bottom-right-radius: .3rem;
+    }
+}
+
+#loginButton{
+    border: none;
+    height: 35px;
+    width: 150px;
+    margin: 0 auto; /* Centra el botón */
+}

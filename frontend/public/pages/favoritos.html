@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favoritos</title>
+
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Amiko" rel="stylesheet">
+  <!-- FontAwesome para iconos -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/background.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/css_favoritos.css">
+  <link rel="stylesheet" href="../css/css_preview_recetas.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"></script>
+
+</head>
+
+<body>
+  <!-- Barra de navegación -->
+  <div id="nav-placeholder"></div>
+  <script>
+      $(document).ready(function() {
+          $("#nav-placeholder").load("../pages/navbar.html")
+      })
+  </script>
+
+  <div class="container mt-4 items-favoritos">
+    <!-- Contenedor para mostrar el mensaje cuando no haya recetas favoritas -->
+    <div id="no-favoritos-message" style="display: none; text-align: center; margin-top: 20px; font-size: 18px; color: #555;">
+        <p>No tienes recetas favoritas.</p>
+    </div>
+    <div id="favoritos-list" class="container">
+      <!-- Aquí se cargarán las recetas favoritas -->
+    </div>
+  </div>
+
+  <script src="../scripts/script_favoritos.js"></script> <!-- Script para favoritos -->
+</body>
+
+</html>

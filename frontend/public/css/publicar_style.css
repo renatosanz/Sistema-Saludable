@@ -1,0 +1,67 @@
+/* Probablemente sea conveniente borrar este archivo  */
+
+.container {
+  text-align: center;
+}
+
+.thermometer {
+  width: 50px;
+  height: 300px;
+  background-color: #ddd;
+  border-radius: 25px;
+  position: relative;
+  margin: 20px auto;
+}
+
+.level {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  border-radius: 25px 25px 0 0;
+  transition: height 0.5s ease-in-out;
+}
+
+.info {
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+#zona_ingredientes {
+  display: grid;
+  grid-template-columns: 8fr 1fr;
+}
+
+.space-btwn {
+  padding: 1rem;
+  display: flex;
+}
+.space-btwn label {
+  margin: auto;
+  margin-right: 1rem;
+}
+.question-btn {
+  height: 40px;
+  width: 40px;
+  background: #ccc;
+  font-size: 32px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+  margin: auto;
+  margin-left: 0;
+}

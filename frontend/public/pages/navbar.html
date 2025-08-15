@@ -1,0 +1,64 @@
+<head>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #be0a27;
+      padding: 10px;
+      color: white;
+    }
+    .navbar .fa-user {
+      font-size: 24px;
+      margin: 3px 4px 0 0;
+    }
+  </style>
+</head>
+
+<div class="nav-bar">
+  <a class="home" href="/index.html">Home</a>
+  <!-- Botones de Iniciar sesión y nombre de usuario si estás logueado -->
+  <a class="alinear" id="login-link" href="/pages/login.html">Iniciar sesión</a>
+  <!-- Visible solo si no está logueado -->
+  <a
+    class="alinear"
+    href="/pages/favoritos.html"
+    id="favoritos-link"
+    style="display: none"
+    >Favoritos</a
+  >
+  <!-- Visible solo si está logueado -->
+  <a
+    class="alinear"
+    href="/pages/publicar.html"
+    id="publicar-link"
+    style="display: none"
+    >Publicar</a
+  >
+  <!-- Visible solo si está logueado -->
+  <a class="alinear" href="/pages/recetas.html">Recetas</a>
+  <!-- Visible solo si no está logueado y es administrador-->
+  <a
+    class="alinear"
+    href="/pages/administrar.html"
+    id="administrar-link"
+    style="display: none"
+    >Administrar</a
+  >
+  <!-- Visible siempre-->
+  <div class="dropdown" style="display: none" id="user-dropdown">
+    <div class="navbar">
+      <i class="fas fa-user"></i>
+    </div>
+    <!-- Visible solo si está logueado -->
+    <div class="dropdown-content">
+      <a id="logout-link">Cerrar sesión</a>
+    </div>
+  </div>
+</div>
+
+<script src="/scripts/script_navbar.js"></script>

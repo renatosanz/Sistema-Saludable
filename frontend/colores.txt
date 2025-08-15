@@ -1,0 +1,11 @@
+Colores recomendados para el diseño
+
+#39a863 - Verde recomendado
+#be0a27 - Rojo recomendado
+#0f72b5 - Azul recomendado
+#f5a697 - Salmon recomendado
+#f29502 - Amarillo recomendado
+
+#590c0c - Vino de "home"
+#073418 - Verde fuerte de fondo
+#00ff00 - Verde claro de fuente

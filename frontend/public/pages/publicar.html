@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Publicar</title>
+    <!-- CSS de la pagina  -->
+    <link rel="stylesheet" href="../css/publicar_style.css" />
+    <!-- CSS del navbar  -->
+    <link rel="stylesheet" href="../css/navbar.css" />
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.10.2/mdb.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Amiko" rel="stylesheet" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.17.0/xlsx.full.min.js"></script>
+    <!-- Script de publicar -->
+    <script src="../scripts/script_publicar.js"></script>
+</head>
+
+<body>
+    <!-- Barra de navegación  -->
+    <div id="nav-placeholder"></div>
+    <script>
+        $(document).ready(function () {
+            $("#nav-placeholder").load("../pages/navbar.html");
+        });
+    </script>
+
+    <!-- Contenido -->
+    <div class="" style="background: radial-gradient(ellipse 60% 100%, #ffffff, #39a863)" id="background-div">
+        <div class="container-fluid mt-5 py-5 h-100">
+            <div class="container shadow p-4 rounded bg-white">
+                <h2 class="w-100 text-center text-white py-3 mb-4"
+                    style="background-color: sandybrown; border-radius: 8px">
+                    Publica tu Receta
+                </h2>
+                <div class="px-3">
+                    <!-- Definir título de receta -->
+                    <label for="titulo-input" class="form-label fw-bold">Título de la publicación:</label>
+                    <input id="titulo-input" type="text" class="form-control"
+                        placeholder="Escribe el título de la receta aquí" />
+
+                    <!-- Cargar la imagen -->
+                    <label for="imagen" class="form-label fw-bold mt-3">Sube tu imagen</label>
+                    <div class="input-group">
+                        <input type="file" class="form-control" id="imagen" name="imagen" accept="image/*" />
+                    </div>
+
+                    <!-- Guía de preparación -->
+                    <label for="preparacion-input" class="form-label fw-bold mt-3">Preparación</label>
+                    <textarea id="preparacion-input" class="form-control"
+                        placeholder="Escribe el método de preparación de tu receta" rows="4"></textarea>
+
+                    <div class="space-btwn">
+                        <!-- Sección de ingredientes  -->
+                        <label for="ingrediente-input" class="form-label fw-bold mt-3">Lista de ingredientes</label>
+
+                        <!-- trigger del modal para ver informacion de carga -->
+                        <button type="button" class="question-btn" data-toggle="modal" data-target="#exampleModalLong">
+                            ?
+                        </button>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="exampleModalLong" tabindex="-1" role="dialog"
+                        aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+                        <div class="modal-dialog" role="document">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="exampleModalLongTitle">
+                                        ¿Cómo agregar ingredientes a tu receta?
+                                    </h5>
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true">&times;</span>
+                                    </button>
+                                </div>
+                                <div class="modal-body">
+                                    <p>
+                                        Para agregar ingredientes a tu receta, es tan fácil como escribir el nombre del
+                                        ingrediente en la barra de búsqueda:
+                                    </p>
+                                    <img class="w-50" src="/images/img_guia_publicar.png">
+                                    <p>En seguida, los resultados que encajen con tu búsqueda se mostrarán en la parte
+                                        inferior:</p>
+                                    <img class="w-50" src="/images/img_guia_publicar2.png">
+                                    <p>
+                                        Así que simplemente da clic o selecciona con las flechas la opción y presiona
+                                        Enter para que se agregue al listado, por lo que solo faltaría que agregues
+                                        la cantidad correspondiente.
+                                    </p>
+                                    <p>Solo toma en cuenta estas reglas:</p>
+                                    <ol>
+                                        <li>Las cantidades de los ingredientes repetidos serán sumadas y registradas
+                                            como uno solo.</li>
+                                        <li>Los ingredientes que no se encuentren en la base de datos no se registrarán.
+                                        </li>
+                                        <li>No se admiten cantidades negativas o no numéricas.</li>
+                                        <li>No se permiten espacios vacíos para registrar ingredientes, por lo que solo
+                                            ocupa los necesarios.
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="zona_ingredientes">
+                        <div id="ingredient-input" class="mt-2">
+                            <!-- Aqui apareceran los ingredientes -->
+                        </div>
+                        <div class="container">
+                            <div class="thermometer">
+                                <div class="level" id="level"></div>
+                            </div>
+                            <div class="info">
+                                <p>Ingredientes ultraprocesados: <span id="value">0</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-secondary mt-2" id="add-ingredient">
+                        Agregar otro ingrediente
+                    </button>
+
+                    <!-- Botón de envío -->
+                    <div class="text-center mt-4">
+                        <button type="button" class="btn btn-primary px-4" id="publicar-receta-btn">
+                            Publicar receta
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

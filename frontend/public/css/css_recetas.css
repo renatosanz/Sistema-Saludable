@@ -1,0 +1,82 @@
+/* Barra de búsqueda */
+#barra_navegacion_Dietas {
+  margin-top: 4rem; /* Margen superior para evitar solapamiento con el navbar */
+  text-align: center;
+}
+
+.barra-item {
+  cursor: pointer;
+}
+
+.barra {
+  display: flex;
+  margin: 2rem 2rem 0 2rem;
+  padding: 20px 0 10px 0;
+  background: gold;
+  justify-content: center;
+}
+
+.barra ul li {
+  cursor: pointer;
+  display: inline-flex;
+  margin-right: 30px;
+}
+
+.barra ul li a {
+  cursor: pointer;
+  display: inline-flex;
+  width: 150px;
+  border-radius: 4px;
+  font-family: 'Amiko';
+  color: #999;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  justify-content: center;
+  background: #eee;
+}
+
+.barra ul li a:hover {
+  color: #fff;
+  background-color: #8eb640;
+}
+
+.barra ul li a.active {
+  color: #fff;
+  background-color: #8eb640;
+}
+
+/* Sección de recetas */
+.items-dietas {
+  padding-top: 10px; 
+  justify-items: center;
+  background-color: #8eb640;
+  margin-bottom: 3rem;
+}
+
+/* Ajuste de contenedor de recetas */
+#recetas-list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+/* Estilo para los elementos de recetas */
+.element-item {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.col-md-3 {
+  width: calc(25% - 20px);
+  margin-bottom: 30px;
+}
+
+#container-text-img {
+  margin-bottom: 10px;
+}

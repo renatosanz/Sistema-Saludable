@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dietas Saludables y Tipos de Dietas</title>
+    <!-- CSS de la pagina -->
+    <link rel="stylesheet" href="css/style.css"> 
+    <!-- CSS del navbar -->
+    <link rel="stylesheet" href="css/navbar.css"> 
+
+    <link href='https://fonts.googleapis.com/css?family=Amiko' rel='stylesheet'>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    
+    
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+  <body>
+
+    <!-- Barra de navegación  -->
+    <div id="nav-placeholder"></div>
+    <script>
+        $(document).ready(function() {
+            $("#nav-placeholder").load("pages/navbar.html")
+        })
+    </script>
+
+    <!-- Carrusel -->
+    <div id="carouselExample" class="carousel slide" data-ride="carousel" data-interval="3000">    
+      <div class="carousel-inner">
+        <div class="carousel-item active ">
+          <img src="images/car1.PNG" class="d-block w-100 d-img2" alt="...">
+          <div class="carousel-caption top-0 mt-4 font-color">
+            <p class=" fs-3 text-uppercase font-color">
+              Por una alimentacion saludable
+            </p>
+            <h1 class="display-1">Habitos Alimenticios Saludables</h1>
+            <p class="alime-ejer-desc">Alimentación / Ejercicio / Descanso</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/car2.PNG" class="d-block w-100 d-img2" alt="...">
+          <div class="carousel-caption top-0 mt-4 font-color">
+            <p class=" fs-3 text-uppercase font-color">
+              Por una alimentacion saludable
+            </p>
+            <h1 class="display-1">Habitos Alimenticios Saludables</h1>
+            <p class="alime-ejer-desc">Alimentación / Ejercicio / Descanso</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="images/car5.PNG" class="d-block w-100 d-img2" alt="...">
+          <div class="carousel-caption top-0 mt-4 font-color">
+            <p class=" fs-3 text-uppercase font-color">
+              Por una alimentacion saludable
+            </p>
+            <h1 class="display-1">Habitos Alimenticios Saludables</h1>
+            <p class="alime-ejer-desc">Alimentación / Ejercicio / Descanso</p>
+          </div>
+        </div>  
+
+        <div class="carousel-item">
+          <img src="images/car7.PNG" class="d-block w-100 d-img2" alt="...">
+          <div class="carousel-caption top-0 mt-4 font-color">
+            <p class=" fs-3 text-uppercase font-color">
+              Por una alimentacion saludable
+            </p>
+            <h1 class="display-1">Habitos Alimenticios Saludables</h1>
+            <p class="alime-ejer-desc">Alimentación / Ejercicio / Descanso</p>
+          </div>
+        </div> 
+
+        <div class="carousel-item">
+          <img src="images/car8.PNG" class="d-block w-100 d-img2" alt="...">
+          <div class="carousel-caption top-0 mt-4 font-color">
+            <p class=" fs-3 text-uppercase font-color">
+              Por una alimentacion saludable
+            </p>
+            <h1 class="display-1">Habitos Alimenticios Saludables</h1>
+            <p class="alime-ejer-desc">Alimentación / Ejercicio / Descanso</p>
+          </div>
+        </div> 
+
+        <div class="carousel-item">
+          <img src="images/car6.PNG" class="d-block w-100 d-img2" alt="...">
+          <div class="carousel-caption top-0 mt-4 font-color">
+            <p class=" fs-3 text-uppercase font-color">
+              Por una alimentacion saludable
+            </p>
+            <h1 class="display-1">Habitos Alimenticios Saludables</h1>
+            <p class="alime-ejer-desc">Alimentación / Ejercicio / Descanso</p>
+          </div>
+        </div> 
+      </div>
+      <a class="carousel-control-prev" href="#carouselExample" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Anterior</span>
+      </a>
+      <a class="carousel-control-next" href="#carouselExample" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Siguiente</span>
+      </a>
+    </div>
+
+  <div id = "background-div">
+    <!-- Contenido -->
+    <div class = "content">
+        <!-- Buena alimentacion otro estilo-->
+        <div class="container-intro">
+          <div class="container-text">
+            <p>Una alimentación saludable consiste en proporcionar los nutrientes y energía
+              necesarios para nuestro cuerpo. Por ello, es importante cuidar lo que habitualmente comemos,
+              es decir, nuestra "dieta".</p>
+          </div>
+          <img src="images/Habitos.png" alt="">
+        </div>
+
+        <div class="container-intro" id="platoBuenComer">
+          <img src="images/pbc.png" alt="">
+          <div class="container-text" id="platoBuenComer-text">
+            <h2 class="title" id="title-plato">Plato del buen comer</h2>
+            <p class = "texto"><span class="italic-text">"El plato del buen comer"</span> 
+              nos permite conformar una alimentación con los nutrientes y energía que necesitamos. 
+              Donde el plato ideal debe contener al menos un alimento de cada grupo de los 
+              siguientes:
+            </p> 
+          </div>
+        </div>
+        
+        <!-- Buena alimentacion original
+        <div class="container" id="cont-def">   
+            <section >
+                <h2 class="title" id="title-def">Habitos Alimenticios Saluadables</h2>
+                    <p>Una alimentación saludable consiste en proporcionar los nutrientes y energía
+                        necesarios para nuestro cuerpo. Por ello, es importante cuidar lo que habitualmente comemos,
+                        es decir, nuestra "dieta".
+                    </p> 
+                    <p>Ya que en sí una dieta, no tiene un valor intrinseco saludable o dañino, solo se refiere
+                        a aquellos alimentos que consumimos con regularidad.
+                    </p>
+            </section>            
+        </div>-->
+        
+        <!-- Plato del buen comer -->
+        <div id="plato">
+            <!-- Plato del buen comer original 
+            <div class = "container">
+                <div class="image-l">
+                    <img src="images/pbc.png" alt="Descripción de la imagen">
+                </div>
+                <div class = "text container-text-plato">
+                    <h2   class="title" id="title-plato">Plato del buen comer</h2>
+                    <p class = "texto"><span class="italic-text">"El plato del buen comer"</span> 
+                        nos permite conformar una alimentación con los nutrientes y energía que necesitamos. 
+                        Donde el plato ideal debe contener al menos un alimento de cada grupo de los 
+                        siguientes:
+                    </p>    
+                </div>
+            </div>-->
+            <div class = "porciones_elementos">
+              <div class="container">
+                
+                <!-- Botones de dropdown -->
+                <div class="botones-porciones">
+                  <div class="ver-fru">
+                    <button>Verduras/Frutas</button>
+                    <div class="contenido-boton-desayuno">
+                      <p>Zanahorias (verduras)</p>
+                      <p>Espinacas (verduras)</p>
+                      <p>Manzanas (frutas)</p>
+                      <p>Naranjas (frutas)</p>
+                      <p>Tomates (verduras)</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Botones de dropdown -->
+                <div class="botones-porciones">
+                  <div class="cer">
+                    <button>Cereales</button>
+                    <div class="contenido-boton-desayuno">
+                      <p>Arroz</p>
+                      <p>Maíz</p>
+                      <p>Avena</p>
+                      <p>Trigo</p>
+                      <p>Sorgo</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Botones de dropdown -->
+                <div class="botones-porciones">
+                  <div class="leg-aoa">
+                    <button>Leguminosas/Alimentos de oigen animal</button>
+                    <div class="contenido-boton-desayuno">
+                      <p>Pollo (animal)</p>
+                      <p>Pescando (animal)</p>
+                      <p>Huevo (animal)</p>
+                      <p>Frijoles (leguminosas)</p>
+                      <p>Lentejas (leguminosas)</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+          </div>
+          </div>
+
+        <!-- Guia -->
+        <div id = "guia">
+            <div class = "container" id="cont-guia">
+                <div class="image-l">
+                    <img src="images/placeholder2.jpg" alt="Descripción de la imagen">
+                </div>
+                <div class = "text">
+                        <h2 class="title">¿Como usar la página?</h2>
+                        <p class = "texto">
+                          Para guardar tus datos y recibir recomendaciones personalizadas inicia sesion.
+                          Al iniciar sesión tendras acceso a la sección Favoritos donde se guardan las receta que te gustaron, también
+                          puedes publicar tus propias recetas en la pestaña publicar, necesitaras un titulo, ingredientes, imagén y metodo de preparación,
+                          en la parte de Recetas podras dar me gusta a recetas, ver ingredientes, metodo de preparación y 
+                          recibir recomendaciones basadas en tus gustos que te facilitaran mejorar tus habitos alimenticios 
+
+                        </p>                    
+                </div>
+            </div>
+        </div>
+        
+        <!-- Referencias -->
+        <section id="referencias" class = "refs">    
+            <h3 >Referencias</h3>   
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic nobis exercitationem at dolores iusto, impedit alias natus, tenetur cupiditate libero laudantium saepe id. Earum sapiente est doloribus alias quis dolore?</p>        
+        </section>    
+    </div>
+  </div>    
+</body>
+</html>

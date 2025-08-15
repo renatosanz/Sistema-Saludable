@@ -1,0 +1,12 @@
+# ignores del frontend
+frontend/node_modules
+frontend/dist
+
+# ignores del backend
+backend/node_modules
+backend/database.db
+backend/uploads/*
+
+# en caso de subir el proyecto a 
+# producción no subir .env al repositorio
+# backend/.env 
